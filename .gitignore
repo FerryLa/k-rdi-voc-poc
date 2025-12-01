@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs / temp
+*.log
+*.tmp
+
+# Data (원본 데이터는 Git에 올리지 않음)
+data/raw/
+data/interim/
+data/tmp/
+
+# 모델 / 중간 산출물
+models/
+reports/figures/
+
+# Secrets / local configs
+.env
+.env.*
+config_local.py
+config.py

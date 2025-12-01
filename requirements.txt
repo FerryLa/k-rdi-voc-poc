@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+sqlalchemy
+psycopg2-binary    # PostgreSQL 사용할 경우
+jupyter
